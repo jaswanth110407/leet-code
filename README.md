@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jaswanth110407/leet-code/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1882-process-tasks-using-servers](https://github.com/jaswanth110407/leet-code/tree/master/1882-process-tasks-using-servers) |
 | [2073-time-needed-to-buy-tickets](https://github.com/jaswanth110407/leet-code/tree/master/2073-time-needed-to-buy-tickets) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/jaswanth110407/leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jaswanth110407/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/jaswanth110407/leet-code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/jaswanth110407/leet-code/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jaswanth110407/leet-code/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jaswanth110407/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/jaswanth110407/leet-code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Manacher
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/jaswanth110407/leet-code/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/jaswanth110407/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [1254-number-of-closed-islands](https://github.com/jaswanth110407/leet-code/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jaswanth110407/leet-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search
 |  |
