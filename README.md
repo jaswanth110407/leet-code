@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/jaswanth110407/leet-code/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jaswanth110407/leet-code/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/jaswanth110407/leet-code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jaswanth110407/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jaswanth110407/leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2409-count-days-spent-together](https://github.com/jaswanth110407/leet-code/tree/master/2409-count-days-spent-together) |
@@ -333,4 +334,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/jaswanth110407/leet-code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
