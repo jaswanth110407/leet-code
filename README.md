@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/jaswanth110407/leet-code/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/jaswanth110407/leet-code/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jaswanth110407/leet-code/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/jaswanth110407/leet-code/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/jaswanth110407/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/jaswanth110407/leet-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jaswanth110407/leet-code/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/jaswanth110407/leet-code/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jaswanth110407/leet-code/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/jaswanth110407/leet-code/tree/master/0063-unique-paths-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jaswanth110407/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/jaswanth110407/leet-code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/jaswanth110407/leet-code/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/jaswanth110407/leet-code/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/jaswanth110407/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [1254-number-of-closed-islands](https://github.com/jaswanth110407/leet-code/tree/master/1254-number-of-closed-islands) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
