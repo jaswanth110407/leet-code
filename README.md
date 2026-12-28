@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jaswanth110407/leet-code/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/jaswanth110407/leet-code/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/jaswanth110407/leet-code/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jaswanth110407/leet-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0319-bulb-switcher](https://github.com/jaswanth110407/leet-code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jaswanth110407/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/jaswanth110407/leet-code/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/jaswanth110407/leet-code/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/jaswanth110407/leet-code/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/jaswanth110407/leet-code/tree/master/0070-climbing-stairs) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jaswanth110407/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/jaswanth110407/leet-code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -355,4 +357,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaswanth110407/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/jaswanth110407/leet-code/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
