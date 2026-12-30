@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/jaswanth110407/leet-code/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jaswanth110407/leet-code/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1882-process-tasks-using-servers](https://github.com/jaswanth110407/leet-code/tree/master/1882-process-tasks-using-servers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jaswanth110407/leet-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/jaswanth110407/leet-code/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaswanth110407/leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/jaswanth110407/leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jaswanth110407/leet-code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/jaswanth110407/leet-code/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jaswanth110407/leet-code/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jaswanth110407/leet-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/jaswanth110407/leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jaswanth110407/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/jaswanth110407/leet-code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jaswanth110407/leet-code/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jaswanth110407/leet-code/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/jaswanth110407/leet-code/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/jaswanth110407/leet-code/tree/master/0796-rotate-string) |
 | [0831-masking-personal-information](https://github.com/jaswanth110407/leet-code/tree/master/0831-masking-personal-information) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jaswanth110407/leet-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2409-count-days-spent-together](https://github.com/jaswanth110407/leet-code/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/jaswanth110407/leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3894-traffic-signal-color](https://github.com/jaswanth110407/leet-code/tree/master/3894-traffic-signal-color) |
